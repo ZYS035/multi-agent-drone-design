@@ -1,0 +1,39 @@
+﻿项目,查阅内容,文件,起始行,结束行,固定链接
+DroneForge AI,航拍需求,examples/photography_drone.json,1,8,https://github.com/AKSHAY-RSOL/LLM-ML_DroneConstructor/blob/0d26991bb1db225507899ebd1b2a17951ae65774/examples/photography_drone.json#L1-L8
+DroneForge AI,需求字段,src/core/state.py,51,80,https://github.com/AKSHAY-RSOL/LLM-ML_DroneConstructor/blob/0d26991bb1db225507899ebd1b2a17951ae65774/src/core/state.py#L51-L80
+DroneForge AI,节点与依赖,src/core/workflow.py,93,146,https://github.com/AKSHAY-RSOL/LLM-ML_DroneConstructor/blob/0d26991bb1db225507899ebd1b2a17951ae65774/src/core/workflow.py#L93-L146
+DroneForge AI,故障分流,src/core/workflow.py,150,193,https://github.com/AKSHAY-RSOL/LLM-ML_DroneConstructor/blob/0d26991bb1db225507899ebd1b2a17951ae65774/src/core/workflow.py#L150-L193
+DroneForge AI,续航核验,src/agents/validator_agent.py,100,110,https://github.com/AKSHAY-RSOL/LLM-ML_DroneConstructor/blob/0d26991bb1db225507899ebd1b2a17951ae65774/src/agents/validator_agent.py#L100-L110
+OpenForge,牧场任务,drone_4/seed.py,23,59,https://github.com/globalhawk04/OpenForge/blob/0fee93e55ee8330a7129d48940f769fe63a9a10d/drone_4/seed.py#L23-L59
+OpenForge,角色交接,drone_4/seed.py,205,258,https://github.com/globalhawk04/OpenForge/blob/0fee93e55ee8330a7129d48940f769fe63a9a10d/drone_4/seed.py#L205-L258
+OpenForge,图文提取,drone_4/refine_arsenal.py,52,74,https://github.com/globalhawk04/OpenForge/blob/0fee93e55ee8330a7129d48940f769fe63a9a10d/drone_4/refine_arsenal.py#L52-L74
+OpenForge,参数回写,drone_4/refine_arsenal.py,191,204,https://github.com/globalhawk04/OpenForge/blob/0fee93e55ee8330a7129d48940f769fe63a9a10d/drone_4/refine_arsenal.py#L191-L204
+OpenForge,选件回退,drone_4/make_fleet.py,70,99,https://github.com/globalhawk04/OpenForge/blob/0fee93e55ee8330a7129d48940f769fe63a9a10d/drone_4/make_fleet.py#L70-L99
+OpenForge,目录生成,drone_4/make_fleet.py,200,230,https://github.com/globalhawk04/OpenForge/blob/0fee93e55ee8330a7129d48940f769fe63a9a10d/drone_4/make_fleet.py#L200-L230
+NemoClaw,机架测试,tests/test_pipeline_integration.py,1,57,https://github.com/himsjukebox/NemoClaw-Virtual-Twin-Companion/blob/56f280f9a6c13fe6d3598d380c32f454a7bb1577/tests/test_pipeline_integration.py#L1-L57
+NemoClaw,几何导出,tools/cad_tool.py,37,90,https://github.com/himsjukebox/NemoClaw-Virtual-Twin-Companion/blob/56f280f9a6c13fe6d3598d380c32f454a7bb1577/tools/cad_tool.py#L37-L90
+NemoClaw,计算记录,main.py,176,211,https://github.com/himsjukebox/NemoClaw-Virtual-Twin-Companion/blob/56f280f9a6c13fe6d3598d380c32f454a7bb1577/main.py#L176-L211
+NemoClaw,体积来源,tools/physics_engine.py,492,501,https://github.com/himsjukebox/NemoClaw-Virtual-Twin-Companion/blob/56f280f9a6c13fe6d3598d380c32f454a7bb1577/tools/physics_engine.py#L492-L501
+NemoClaw,物理判据,agents/validator_agent.py,507,559,https://github.com/himsjukebox/NemoClaw-Virtual-Twin-Companion/blob/56f280f9a6c13fe6d3598d380c32f454a7bb1577/agents/validator_agent.py#L507-L559
+NemoClaw,反馈与退出,main.py,306,356,https://github.com/himsjukebox/NemoClaw-Virtual-Twin-Companion/blob/56f280f9a6c13fe6d3598d380c32f454a7bb1577/main.py#L306-L356
+Quadcopter Prop,混合搜索,src/autoresearch/researcher.py,261,326,https://github.com/ostenjap/LLM-Agent-generated-Quadcopter-Prop/blob/64017d7efdd80ed0d62d8e22bdc9d0a849998780/src/autoresearch/researcher.py#L261-L326
+Quadcopter Prop,评价函数,src/optimization/evaluate.py,33,97,https://github.com/ostenjap/LLM-Agent-generated-Quadcopter-Prop/blob/64017d7efdd80ed0d62d8e22bdc9d0a849998780/src/optimization/evaluate.py#L33-L97
+Quadcopter Prop,结果集,src/autoresearch/notebook.py,74,108,https://github.com/ostenjap/LLM-Agent-generated-Quadcopter-Prop/blob/64017d7efdd80ed0d62d8e22bdc9d0a849998780/src/autoresearch/notebook.py#L74-L108
+Quadcopter Prop,首版结果,README.md,368,392,https://github.com/ostenjap/LLM-Agent-generated-Quadcopter-Prop/blob/64017d7efdd80ed0d62d8e22bdc9d0a849998780/README.md#L368-L392
+eljazari.ai,两次审查,apps/api/graph/workflow.py,162,245,https://github.com/ezzhamed/eljazari.ai/blob/dc755c98d1effa87221eada9f38ea956ff4384a3/apps/api/graph/workflow.py#L162-L245
+eljazari.ai,验收程序,apps/api/pipelines/simulation_acceptance.py,39,135,https://github.com/ezzhamed/eljazari.ai/blob/dc755c98d1effa87221eada9f38ea956ff4384a3/apps/api/pipelines/simulation_acceptance.py#L39-L135
+eljazari.ai,第四轮汇总,benchmarks/results/2026-10-26-v4/report.md,5,16,https://github.com/ezzhamed/eljazari.ai/blob/dc755c98d1effa87221eada9f38ea956ff4384a3/benchmarks/results/2026-10-26-v4/report.md#L5-L16
+eljazari.ai,逐次记录,benchmarks/results/2026-10-26-v4/runs.jsonl,1,48,https://github.com/ezzhamed/eljazari.ai/blob/dc755c98d1effa87221eada9f38ea956ff4384a3/benchmarks/results/2026-10-26-v4/runs.jsonl#L1-L48
+eljazari.ai,高度偏差,docs/BENCHMARK.md,146,155,https://github.com/ezzhamed/eljazari.ai/blob/dc755c98d1effa87221eada9f38ea956ff4384a3/docs/BENCHMARK.md#L146-L155
+eljazari.ai,新版演示,docs/BENCHMARK.md,21,40,https://github.com/ezzhamed/eljazari.ai/blob/dc755c98d1effa87221eada9f38ea956ff4384a3/docs/BENCHMARK.md#L21-L40
+Quiver Dock,首轮分工,colophon.html,86,106,https://github.com/thomasgarrison/quiver-dock-experiment/blob/399c7ba4462bd89a7a6ee2de332c89f5de35b128/colophon.html#L86-L106
+Quiver Dock,第二轮评审,colophon.html,185,205,https://github.com/thomasgarrison/quiver-dock-experiment/blob/399c7ba4462bd89a7a6ee2de332c89f5de35b128/colophon.html#L185-L205
+Quiver Dock,失败工况,landing.html,42,66,https://github.com/thomasgarrison/quiver-dock-experiment/blob/399c7ba4462bd89a7a6ee2de332c89f5de35b128/landing.html#L42-L66
+Quiver Dock,复算对照,landing.html,74,109,https://github.com/thomasgarrison/quiver-dock-experiment/blob/399c7ba4462bd89a7a6ee2de332c89f5de35b128/landing.html#L74-L109
+Quiver Dock,遗留风险,open-items.html,64,81,https://github.com/thomasgarrison/quiver-dock-experiment/blob/399c7ba4462bd89a7a6ee2de332c89f5de35b128/open-items.html#L64-L81
+Quiver Dock,物料清单,assets/bom/BOM-REV2.csv,1,130,https://github.com/thomasgarrison/quiver-dock-experiment/blob/399c7ba4462bd89a7a6ee2de332c89f5de35b128/assets/bom/BOM-REV2.csv#L1-L130
+InventAI,产品简报,README.md,78,94,https://github.com/Sumeet1249/inventai/blob/61bcc4cc5706079a5b77483a75bc65689982ea04/README.md#L78-L94
+InventAI,任务路由,services/innovation-engine/orchestrator/graph.py,8,53,https://github.com/Sumeet1249/inventai/blob/61bcc4cc5706079a5b77483a75bc65689982ea04/services/innovation-engine/orchestrator/graph.py#L8-L53
+InventAI,异常返回,services/innovation-engine/orchestrator/executor.py,20,46,https://github.com/Sumeet1249/inventai/blob/61bcc4cc5706079a5b77483a75bc65689982ea04/services/innovation-engine/orchestrator/executor.py#L20-L46
+InventAI,简化流程,services/innovation-engine/workflow/master_workflow.py,25,54,https://github.com/Sumeet1249/inventai/blob/61bcc4cc5706079a5b77483a75bc65689982ea04/services/innovation-engine/workflow/master_workflow.py#L25-L54
+InventAI,模拟服务,services/innovation-engine/orchestrator/service_tools.py,15,33,https://github.com/Sumeet1249/inventai/blob/61bcc4cc5706079a5b77483a75bc65689982ea04/services/innovation-engine/orchestrator/service_tools.py#L15-L33

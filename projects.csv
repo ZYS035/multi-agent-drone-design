@@ -1,0 +1,8 @@
+﻿序号,简称,产品,设计思路,证据边界,许可标识,上游仓库,原址,固定提交,子模块
+01,DroneForge AI,航拍四旋翼整机,用统一需求表组织专业分工，按故障类型返工,17 个图节点，未核实样例机达标,MIT,AKSHAY-RSOL/LLM-ML_DroneConstructor,https://github.com/AKSHAY-RSOL/LLM-ML_DroneConstructor,0d26991bb1db225507899ebd1b2a17951ae65774,projects/01-droneforge
+02,OpenForge,牧场巡检无人机,分开自制与采购，多模态补全零件参数,无匹配时仍可返回首项,AGPL-3.0-or-later,globalhawk04/OpenForge,https://github.com/globalhawk04/OpenForge,0fee93e55ee8330a7129d48940f769fe63a9a10d,projects/02-openforge
+03,NemoClaw,四旋翼机架、桨及电机座,参数驱动 CAD，工程计算可否决模型判断,迭代结束与合格有区别，体积可为估值,MIT,himsjukebox/NemoClaw-Virtual-Twin-Companion,https://github.com/himsjukebox/NemoClaw-Virtual-Twin-Companion,56f280f9a6c13fe6d3598d380c32f454a7bb1577,projects/03-nemoclaw
+04,Quadcopter Prop,四旋翼螺旋桨,多角色提出候选，解析模型筛出多目标折中解,首版为解析估计，仍需独立验证,MIT,ostenjap/LLM-Agent-generated-Quadcopter-Prop,https://github.com/ostenjap/LLM-Agent-generated-Quadcopter-Prop,64017d7efdd80ed0d62d8e22bdc9d0a849998780,projects/04-propeller
+05,eljazari.ai,屋顶巡检四旋翼,人工审查设计与代码，再用仿真遥测核对原始要求,区分基准替代和模型原案，限软件在环,MIT,ezzhamed/eljazari.ai,https://github.com/ezzhamed/eljazari.ai,dc755c98d1effa87221eada9f38ea956ff4384a3,projects/05-eljazari
+06,Quiver Dock,PT3 无人机停靠站,并行提案与独立评审，旧版本回归对照,设计档案，仍有跨版本未决项,未见独立许可证,thomasgarrison/quiver-dock-experiment,https://github.com/thomasgarrison/quiver-dock-experiment,399c7ba4462bd89a7a6ee2de332c89f5de35b128,projects/06-quiver
+07,InventAI,折叠式桥梁巡检四旋翼,将专利、研究、建模、仿真和商业分析串联,架构对照，部分路径含模拟返回,LICENSE 文件为空,Sumeet1249/inventai,https://github.com/Sumeet1249/inventai,61bcc4cc5706079a5b77483a75bc65689982ea04,projects/07-inventai
