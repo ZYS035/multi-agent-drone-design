@@ -37,3 +37,46 @@ InventAI,任务路由,services/innovation-engine/orchestrator/graph.py,8,53,http
 InventAI,异常返回,services/innovation-engine/orchestrator/executor.py,20,46,https://github.com/Sumeet1249/inventai/blob/61bcc4cc5706079a5b77483a75bc65689982ea04/services/innovation-engine/orchestrator/executor.py#L20-L46
 InventAI,简化流程,services/innovation-engine/workflow/master_workflow.py,25,54,https://github.com/Sumeet1249/inventai/blob/61bcc4cc5706079a5b77483a75bc65689982ea04/services/innovation-engine/workflow/master_workflow.py#L25-L54
 InventAI,模拟服务,services/innovation-engine/orchestrator/service_tools.py,15,33,https://github.com/Sumeet1249/inventai/blob/61bcc4cc5706079a5b77483a75bc65689982ea04/services/innovation-engine/orchestrator/service_tools.py#L15-L33
+Multi-Agent-CAD,夹爪需求,mac_assembly/assembly_prompts/natural_language_benchmarks/01_hinged_twin_claw_gripper.md,1,10,https://github.com/Pan-Chera/Multi-Agent-CAD/blob/fa279076cf412d90533144702f9b11bc953fa989/mac_assembly/assembly_prompts/natural_language_benchmarks/01_hinged_twin_claw_gripper.md#L1-L10
+Multi-Agent-CAD,关节、碰撞与交付要求,mac_assembly/assembly_prompts/natural_language_benchmarks/01_hinged_twin_claw_gripper.md,49,57,https://github.com/Pan-Chera/Multi-Agent-CAD/blob/fa279076cf412d90533144702f9b11bc953fa989/mac_assembly/assembly_prompts/natural_language_benchmarks/01_hinged_twin_claw_gripper.md#L49-L57
+Multi-Agent-CAD,命令行入口,mac_assembly/README.md,201,215,https://github.com/Pan-Chera/Multi-Agent-CAD/blob/fa279076cf412d90533144702f9b11bc953fa989/mac_assembly/README.md#L201-L215
+Multi-Agent-CAD,各角色的职责,mac_assembly/README.md,70,83,https://github.com/Pan-Chera/Multi-Agent-CAD/blob/fa279076cf412d90533144702f9b11bc953fa989/mac_assembly/README.md#L70-L83
+Multi-Agent-CAD,工作流及返工分支,mac_assembly/graph_assembly.py,934,970,https://github.com/Pan-Chera/Multi-Agent-CAD/blob/fa279076cf412d90533144702f9b11bc953fa989/mac_assembly/graph_assembly.py#L934-L970
+Multi-Agent-CAD,失败分类,mac_assembly/graph_assembly.py,436,464,https://github.com/Pan-Chera/Multi-Agent-CAD/blob/fa279076cf412d90533144702f9b11bc953fa989/mac_assembly/graph_assembly.py#L436-L464
+Multi-Agent-CAD,降级交付规则,mac_assembly/README.md,191,199,https://github.com/Pan-Chera/Multi-Agent-CAD/blob/fa279076cf412d90533144702f9b11bc953fa989/mac_assembly/README.md#L191-L199
+SPICESurfing,电路任务,tasks/easy_12.json,1,5,https://github.com/fwilson12/SPICESurfing/blob/3c2f4d36c4d238d0c38e70e46f08af2e30a8aa55/tasks/easy_12.json#L1-L5
+SPICESurfing,三角色迭代,main.py,15,65,https://github.com/fwilson12/SPICESurfing/blob/3c2f4d36c4d238d0c38e70e46f08af2e30a8aa55/main.py#L15-L65
+SPICESurfing,启动参数,main.py,172,188,https://github.com/fwilson12/SPICESurfing/blob/3c2f4d36c4d238d0c38e70e46f08af2e30a8aa55/main.py#L172-L188
+SPICESurfing,瞬态仿真,agents/optimizer.py,426,440,https://github.com/fwilson12/SPICESurfing/blob/3c2f4d36c4d238d0c38e70e46f08af2e30a8aa55/agents/optimizer.py#L426-L440
+SPICESurfing,起振与衰减检查,agents/optimizer.py,548,563,https://github.com/fwilson12/SPICESurfing/blob/3c2f4d36c4d238d0c38e70e46f08af2e30a8aa55/agents/optimizer.py#L548-L563
+SPICESurfing,最终评审与诊断,agents/optimizer.py,835,857,https://github.com/fwilson12/SPICESurfing/blob/3c2f4d36c4d238d0c38e70e46f08af2e30a8aa55/agents/optimizer.py#L835-L857
+SPICESurfing,示例网表,visualizations/easy_12.ckt,1,28,https://github.com/fwilson12/SPICESurfing/blob/3c2f4d36c4d238d0c38e70e46f08af2e30a8aa55/visualizations/easy_12.ckt#L1-L28
+Debate2Create,游泳任务,cfg/env/swimmer.yaml,1,4,https://github.com/kevinxqiu/debate2create/blob/bc4a24a51e0bc4bcb3e793032e801f84f1649bff/cfg/env/swimmer.yaml#L1-L4
+Debate2Create,多智能体配置,cfg/config.yaml,30,39,https://github.com/kevinxqiu/debate2create/blob/bc4a24a51e0bc4bcb3e793032e801f84f1649bff/cfg/config.yaml#L30-L39
+Debate2Create,形态提案与批评,src/debate.py,1513,1543,https://github.com/kevinxqiu/debate2create/blob/bc4a24a51e0bc4bcb3e793032e801f84f1649bff/src/debate.py#L1513-L1543
+Debate2Create,综合提案与新奖励,src/debate.py,1569,1589,https://github.com/kevinxqiu/debate2create/blob/bc4a24a51e0bc4bcb3e793032e801f84f1649bff/src/debate.py#L1569-L1589
+Debate2Create,批量训练,src/debate.py,1620,1636,https://github.com/kevinxqiu/debate2create/blob/bc4a24a51e0bc4bcb3e793032e801f84f1649bff/src/debate.py#L1620-L1636
+Debate2Create,保存优胜方案与反馈,src/debate.py,1800,1827,https://github.com/kevinxqiu/debate2create/blob/bc4a24a51e0bc4bcb3e793032e801f84f1649bff/src/debate.py#L1800-L1827
+Debate2Create,机体 XML,baselines/swimmer/d2c/swimmer_modified.xml,18,38,https://github.com/kevinxqiu/debate2create/blob/bc4a24a51e0bc4bcb3e793032e801f84f1649bff/baselines/swimmer/d2c/swimmer_modified.xml#L18-L38
+Debate2Create,奖励函数,baselines/swimmer/d2c/reward_id0.py,8,29,https://github.com/kevinxqiu/debate2create/blob/bc4a24a51e0bc4bcb3e793032e801f84f1649bff/baselines/swimmer/d2c/reward_id0.py#L8-L29
+OpenAeroStruct LLM Agent,机翼原始约束,src/benchmark_case3.py,19,26,https://github.com/ideas-um/openaerostruct-llm-agent/blob/09336bd12e5816cd212ad5b83d35c560599ea803/src/benchmark_case3.py#L19-L26
+OpenAeroStruct LLM Agent,案例入口与输出,README.md,136,148,https://github.com/ideas-um/openaerostruct-llm-agent/blob/09336bd12e5816cd212ad5b83d35c560599ea803/README.md#L136-L148
+OpenAeroStruct LLM Agent,代码审计,src/agent_logic.py,437,480,https://github.com/ideas-um/openaerostruct-llm-agent/blob/09336bd12e5816cd212ad5b83d35c560599ea803/src/agent_logic.py#L437-L480
+OpenAeroStruct LLM Agent,重试及修改记录,src/benchmark_case3.py,316,345,https://github.com/ideas-um/openaerostruct-llm-agent/blob/09336bd12e5816cd212ad5b83d35c560599ea803/src/benchmark_case3.py#L316-L345
+OpenAeroStruct LLM Agent,自动批准策略,src/benchmark_case3.py,425,435,https://github.com/ideas-um/openaerostruct-llm-agent/blob/09336bd12e5816cd212ad5b83d35c560599ea803/src/benchmark_case3.py#L425-L435
+OpenAeroStruct LLM Agent,常规交互入口,README.md,10,13,https://github.com/ideas-um/openaerostruct-llm-agent/blob/09336bd12e5816cd212ad5b83d35c560599ea803/README.md#L10-L13
+Agentic Engineering Design,净水装置需求,run_pipeline.py,36,49,https://github.com/SoheylM/agentic-eng-design/blob/a4d47ad5862f8ab9460db8bc036b1de5b58d6416/run_pipeline.py#L36-L49
+Agentic Engineering Design,上游运行示例,README.md,48,55,https://github.com/SoheylM/agentic-eng-design/blob/a4d47ad5862f8ab9460db8bc036b1de5b58d6416/README.md#L48-L55
+Agentic Engineering Design,批处理调用,run_pipeline.py,80,95,https://github.com/SoheylM/agentic-eng-design/blob/a4d47ad5862f8ab9460db8bc036b1de5b58d6416/run_pipeline.py#L80-L95
+Agentic Engineering Design,多智能体图及交互开关,workflows/mas_workflow.py,37,80,https://github.com/SoheylM/agentic-eng-design/blob/a4d47ad5862f8ab9460db8bc036b1de5b58d6416/workflows/mas_workflow.py#L37-L80
+Agentic Engineering Design,消息转发节点,agents/human.py,9,28,https://github.com/SoheylM/agentic-eng-design/blob/a4d47ad5862f8ab9460db8bc036b1de5b58d6416/agents/human.py#L9-L28
+Agentic Engineering Design,完成标记与回路,agents/supervisor.py,101,134,https://github.com/SoheylM/agentic-eng-design/blob/a4d47ad5862f8ab9460db8bc036b1de5b58d6416/agents/supervisor.py#L101-L134
+Agentic Engineering Design,第一份快照,runs/20250616_125436_IDETC2025/reasoning_t1.0_mas_run04/DSG_1.json,175,179,https://github.com/SoheylM/agentic-eng-design/blob/a4d47ad5862f8ab9460db8bc036b1de5b58d6416/runs/20250616_125436_IDETC2025/reasoning_t1.0_mas_run04/DSG_1.json#L175-L179
+Agentic Engineering Design,过滤模块的验证计划,runs/20250616_125436_IDETC2025/reasoning_t1.0_mas_run04/DSG_2.json,40,71,https://github.com/SoheylM/agentic-eng-design/blob/a4d47ad5862f8ab9460db8bc036b1de5b58d6416/runs/20250616_125436_IDETC2025/reasoning_t1.0_mas_run04/DSG_2.json#L40-L71
+Agentic Engineering Design,第二份快照,runs/20250616_125436_IDETC2025/reasoning_t1.0_mas_run04/DSG_2.json,295,300,https://github.com/SoheylM/agentic-eng-design/blob/a4d47ad5862f8ab9460db8bc036b1de5b58d6416/runs/20250616_125436_IDETC2025/reasoning_t1.0_mas_run04/DSG_2.json#L295-L300
+Agentic Engineering Design,其他任务的完成快照,runs/20250616_123520_IDETC2025/reasoning_t0.5_mas_run00/DSG_2.json,1,35,https://github.com/SoheylM/agentic-eng-design/blob/a4d47ad5862f8ab9460db8bc036b1de5b58d6416/runs/20250616_123520_IDETC2025/reasoning_t0.5_mas_run00/DSG_2.json#L1-L35
+Agentic Engineering Design,该快照的结束标记,runs/20250616_123520_IDETC2025/reasoning_t0.5_mas_run00/DSG_2.json,180,183,https://github.com/SoheylM/agentic-eng-design/blob/a4d47ad5862f8ab9460db8bc036b1de5b58d6416/runs/20250616_123520_IDETC2025/reasoning_t0.5_mas_run00/DSG_2.json#L180-L183
+AI-CAD,角色清单,README.md,223,238,https://github.com/ai-cad-labs/ai-cad/blob/578aed92f2856040f24e289f3155fe430eacfee8/README.md#L223-L238
+AI-CAD,转人工与导出条件,.shared/agents/orchestrator/instructions.md,409,422,https://github.com/ai-cad-labs/ai-cad/blob/578aed92f2856040f24e289f3155fe430eacfee8/.shared/agents/orchestrator/instructions.md#L409-L422
+AI-CAD,间隙与评审结果,README.md,352,377,https://github.com/ai-cad-labs/ai-cad/blob/578aed92f2856040f24e289f3155fe430eacfee8/README.md#L352-L377
+AI-CAD,输送轴的转人工案例,README.md,424,447,https://github.com/ai-cad-labs/ai-cad/blob/578aed92f2856040f24e289f3155fe430eacfee8/README.md#L424-L447

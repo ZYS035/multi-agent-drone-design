@@ -31,3 +31,22 @@ print('Accepted supported cases by design source:', dict(Counter(r['design']['so
 print('Scored failures:', [(r['case_id'], r['repeat']) for r in runs if r['expected_met'] is False])
 bom = rows('projects/06-quiver/assets/bom/BOM-REV2.csv')
 print('BOM entries:', len(bom), 'with TODO-VERIFY in notes:', sum('TODO-VERIFY' in row['notes'] for row in bom))
+
+# Second collection. Parse the upstream artifacts as data only.
+import xml.etree.ElementTree as ET
+folders = {p['简称']: root / p['子模块'] for p in projects}
+assert len(folders) == len(projects)
+assert {r['项目'] for r in sources} == set(folders)
+netlist = folders['SPICESurfing'] / 'visualizations/easy_12.ckt'
+devices = Counter(line[:2] for line in netlist.read_text(encoding='utf8').splitlines()
+                  if line.startswith(('MP', 'MN')))
+print('Ring oscillator transistors:', dict(devices))
+swimmer = ET.parse(folders['Debate2Create'] / 'baselines/swimmer/d2c/swimmer_modified.xml')
+print('Swimmer bodies / motors:', len(swimmer.findall('.//worldbody//body')),
+      len(swimmer.findall('.//actuator/motor')))
+water = (folders['Agentic Engineering Design'] / 'runs/20250616_125436_IDETC2025'
+         / 'reasoning_t1.0_mas_run04')
+for path in sorted(water.glob('DSG_*.json')):
+    snapshot = json.loads(path.read_text(encoding='utf8'))
+    print('Water system', path.name, 'nodes / edges / complete:',
+          len(snapshot['nodes']), len(snapshot['edges']), snapshot['workflow_complete'])
